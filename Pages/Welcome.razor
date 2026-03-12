@@ -1,0 +1,13 @@
+@page "/welcome"
+@using Microsoft.AspNetCore.Components
+
+<h3>Welcome</h3>
+<p>Hello, @DisplayUser!</p>
+
+@code {
+    [Parameter]
+    [SupplyParameterFromQuery]
+    public string? user { get; set; }
+
+    private string DisplayUser => string.IsNullOrEmpty(user) ? "guest" : user!;
+}
