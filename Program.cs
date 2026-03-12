@@ -1,6 +1,7 @@
 using LoginPage1.Components;
 
 var builder = WebApplication.CreateBuilder(args);
+Console.WriteLine("Test");
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
